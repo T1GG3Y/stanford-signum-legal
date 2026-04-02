@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — Stanford Signum</title>
+    <title>Stanford Signum — Daily Team Wellness Reflections</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -12,40 +12,69 @@
             background: #fff;
             line-height: 1.6;
         }
-        .container {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 48px 24px 80px;
+        .hero {
+            text-align: center;
+            padding: 80px 24px 60px;
         }
-        h1 {
-            font-size: 32px;
+        .hero h1 {
+            font-size: 44px;
             font-weight: 700;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
         }
-        .updated {
-            font-size: 14px;
+        .hero .tagline {
+            font-size: 20px;
             color: #86868b;
             margin-bottom: 40px;
         }
-        h2 {
-            font-size: 20px;
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+        .features {
+            display: grid;
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+        .feature {
+            background: #f5f5f7;
+            border-radius: 16px;
+            padding: 28px;
+        }
+        .feature .icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+        .feature h3 {
+            font-size: 18px;
             font-weight: 600;
-            margin-top: 32px;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
         }
-        p, li {
-            font-size: 16px;
+        .feature p {
+            font-size: 15px;
             color: #424245;
-            margin-bottom: 12px;
         }
-        ul {
-            padding-left: 20px;
-            margin-bottom: 12px;
+        .cta {
+            text-align: center;
+            padding: 40px 0;
         }
-        li { margin-bottom: 6px; }
-        a { color: #0066cc; text-decoration: none; }
-        a:hover { text-decoration: underline; }
+        .cta p {
+            font-size: 16px;
+            color: #86868b;
+        }
+        .links {
+            text-align: center;
+            margin-top: 32px;
+        }
+        .links a {
+            color: #0066cc;
+            text-decoration: none;
+            margin: 0 16px;
+            font-size: 14px;
+        }
+        .links a:hover { text-decoration: underline; }
         .footer {
+            text-align: center;
             margin-top: 48px;
             padding-top: 24px;
             border-top: 1px solid #e5e5e5;
@@ -55,43 +84,44 @@
     </style>
 </head>
 <body>
+    <div class="hero">
+        <h1>Stanford Signum</h1>
+        <p class="tagline">Daily team wellness reflections, powered by your voice.</p>
+    </div>
+
     <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: April 1, 2025</p>
+        <div class="features">
+            <div class="feature">
+                <div class="icon">🎙️</div>
+                <h3>Voice-First Reflections</h3>
+                <p>Answer guided daily prompts with your voice. No typing needed — just speak naturally about your mood, trust, communication, belonging, and motivation.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">📊</div>
+                <h3>Track Your Wellness</h3>
+                <p>Rate your mood across school, sports, and life each day. Build streaks, view trends on the calendar, and replay past reflections anytime.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🤝</div>
+                <h3>Built for Teams</h3>
+                <p>Join your team with a unique code from your coach. Strengthen team culture through daily self-awareness and reflection.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🔒</div>
+                <h3>Private &amp; Secure</h3>
+                <p>Your reflections are encrypted and stored securely. No third-party tracking, no ads, no data sharing. Delete your data anytime.</p>
+            </div>
+        </div>
 
-        <h2>What Data We Collect</h2>
-        <p>Stanford Signum collects the following data to provide its core functionality:</p>
-        <ul>
-            <li>Email address (for account authentication)</li>
-            <li>Full name (for your profile)</li>
-            <li>Team code (to associate you with your team)</li>
-            <li>Mood ratings (daily mood, school, sports, and life scores)</li>
-            <li>Audio recordings (your daily reflection responses)</li>
-        </ul>
+        <div class="cta">
+            <p>Available on the App Store for iPhone.</p>
+        </div>
 
-        <h2>How Your Data Is Stored</h2>
-        <p>All data is stored securely using Supabase, which provides:</p>
-        <ul>
-            <li>Encryption at rest for all database records</li>
-            <li>Encrypted file storage for audio recordings</li>
-            <li>Row-level security ensuring you can only access your own data</li>
-            <li>Infrastructure hosted on AWS with SOC 2 compliance</li>
-        </ul>
-
-        <h2>Third-Party Tracking &amp; Analytics</h2>
-        <p>Stanford Signum does not use any third-party tracking, analytics, or advertising services. We do not sell, share, or transfer your data to any third parties.</p>
-
-        <h2>Data Retention &amp; Deletion</h2>
-        <p>Your data is retained as long as your account is active. You can delete your account at any time from the Settings screen, which will permanently remove:</p>
-        <ul>
-            <li>Your user profile</li>
-            <li>All interview and reflection records</li>
-            <li>All audio recordings from storage</li>
-        </ul>
-        <p>You may also request deletion by contacting us.</p>
-
-        <h2>Contact</h2>
-        <p>If you have questions about this privacy policy or your data, please contact us at <a href="mailto:support@signum.app">support@signum.app</a>.</p>
+        <div class="links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Support</a>
+        </div>
 
         <div class="footer">
             <p>&copy; 2025 Stanford Signum. All rights reserved.</p>
